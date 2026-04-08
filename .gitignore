@@ -1,0 +1,15 @@
+node_modules/
+.env
+dist/
+.DS_Store
+*.log
+
+# Vite cache
+.vite/
+
+# OS
+Thumbs.db
+
+# Local env variants
+.env.local
+.env.*.local
